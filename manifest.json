@@ -1,0 +1,27 @@
+{
+  "name": "ハナシカタ｜話す速さ・間・口ぐせのチェック",
+  "short_name": "ハナシカタ",
+  "description": "授業のはじめの説明、集会の話、保護者会のあいさつを話してみると、速さ・間の取り方・声の大小の変化と、「えー」「あのー」などの口ぐせの回数がわかります。前に話したときとくらべて、のびが見えます。原稿から話す時間を出す機能も。録音は残さず、音の",
+  "id": "/hanashikata/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
